@@ -1,0 +1,232 @@
+.price-package {
+    background: rgba(255, 130, 37, 0.05);
+    padding: 64px 0;
+
+    .heading {
+        color: #FF8225;
+        font-size: 48px;
+        font-weight: 500;
+        line-height: 56px;
+        letter-spacing: -0.48px;
+        text-align: center;
+    }
+
+    .text {
+        color: #5E6A6D;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 24px;
+        letter-spacing: -0.18px;
+        width: 540px;
+        margin-top: 24px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+    
+    .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 600px; // Fixed height for all cards
+        padding: 28px !important;
+        border-radius: 24px;
+        border: 1px solid rgba(94, 106, 109, 0.20);
+        background: #FFF;
+        cursor: pointer;
+        transition: all 0.4s ease-in-out;
+        position: relative;
+        overflow: hidden;
+      
+        .package {
+          color: #FF8225;
+          font-size: 24px;
+          font-weight: 500;
+          line-height: 28px;
+          letter-spacing: -0.24px;
+        }
+      
+        .text-line {
+          color: #5E6A6D;
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 24px;
+          margin-top: 16px;
+      
+          span {
+            color: #FF8225;
+            font-size: 48px;
+            font-weight: 500;
+            line-height: 56px;
+            letter-spacing: -0.48px;
+          }
+        }
+      
+        .divider {
+          margin: 28px 0;
+          height: 1px;
+        }
+      
+        .MuiList-root {
+          flex-grow: 1;
+          overflow-y: auto; // Optional: if there's overflow
+        }
+      
+        .btn {
+          align-self: center;
+          border-radius: 20px;
+          border: 1px solid var(--Orange, #FF8225);
+          color: var(--Orange, #FF8225);
+          font-size: 14px;
+          padding: 12px 64px;
+          font-weight: 500;
+          line-height: 24px;
+          letter-spacing: -0.18px;
+          transition: 0.3s all;
+          margin-top: 32px;
+        }
+      
+        &:hover {
+          transform: scale(1.03);
+          width: 110%; // make it expand
+          z-index: 2;
+          border: 1px solid #FFF;
+          background: var(--Orange, #FF8225);
+          color: #FFF;
+      
+          .package,
+          .text-line,
+          .text-line span,
+          .btn {
+            color: #FFF;
+          }
+      
+          .btn {
+            background: #FFF;
+            color: #FF8225;
+          }
+        }
+      }
+      
+      
+      
+      
+      
+
+    // Responsive styles
+    @media (max-width: 1024px) {
+        .heading {
+            font-size: 40px;
+            line-height: 48px;
+        }
+
+        .text {
+            font-size: 16px;
+            line-height: 22px;
+            width: 80%; // Reduced width for medium screens
+        }
+
+        .card {
+            padding: 24px !important;
+
+            .package {
+                font-size: 22px;
+                line-height: 26px;
+            }
+
+            .text-line {
+                font-size: 15px;
+
+                span {
+                    font-size: 40px;
+                    line-height: 48px;
+                }
+            }
+
+            .btn {
+                padding: 14px 80px;
+                font-size: 13px;
+                margin-top: 60px;
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        padding: 48px 0;
+
+        .heading {
+            font-size: 36px;
+            line-height: 44px;
+        }
+
+        .text {
+            font-size: 15px;
+            line-height: 20px;
+            width: 100%; // Full width on smaller screens
+        }
+
+        .card {
+            padding: 20px !important;
+            margin-bottom: 20px;
+
+            .package {
+                font-size: 20px;
+                line-height: 24px;
+            }
+
+            .text-line {
+                font-size: 14px;
+
+                span {
+                    font-size: 36px;
+                    line-height: 44px;
+                }
+            }
+
+            .btn {
+                padding: 12px 60px;
+                font-size: 12px;
+                margin-top: 40px;
+            }
+        }
+    }
+
+    @media (max-width: 480px) {
+        padding: 32px 0;
+
+        .heading {
+            font-size: 32px;
+            line-height: 40px;
+        }
+
+        .text {
+            font-size: 14px;
+            line-height: 20px;
+            padding: 0 16px;
+        }
+
+        .card {
+            padding: 16px !important;
+
+            .package {
+                font-size: 18px;
+                line-height: 22px;
+            }
+
+            .text-line {
+                font-size: 13px;
+
+                span {
+                    font-size: 32px;
+                    line-height: 40px;
+                }
+            }
+
+            .btn {
+                padding: 10px 40px;
+                font-size: 12px;
+                margin-top: 32px;
+            }
+        }
+    }
+}
